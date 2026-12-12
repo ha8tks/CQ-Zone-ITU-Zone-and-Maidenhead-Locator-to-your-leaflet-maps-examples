@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <title>CQ Zone, ITU Zone and Maidenhead Locator to your leaflet maps</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   	<script type="text/javascript"  src="https://unpkg.com/leaflet@latest/dist/leaflet.js"></script>
-	<link rel="stylesheet" href="https://unpkg.com/leaflet@latest/dist/leaflet.css" />
-    <script src="https://unpkg.com/leaflet.vectorgrid@latest/dist/Leaflet.VectorGrid.js"></script>
-	<script src="https://cdn.jsdelivr.net/npm/text-image/dist/text-image.js"></script>
+   	<script type="text/javascript"  src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet.vectorgrid@1.3.0/dist/Leaflet.VectorGrid.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/text-image@0.7.0/dist/text-image.js"></script>
 	<script src="https://ha8tks.github.io/Leaflet.CQzones/src/L.CQzones.js"></script>
 	<script src="https://ha8tks.github.io/Leaflet.ITUzones/src/L.ITUzones.js"></script>
 	<script src="https://ha8tks.github.io/Leaflet.Maidenhead/src/L.Maidenhead.js"></script>
@@ -26,15 +26,11 @@
 	<div id="map"></div>
 
 	<script>
-   
-		var cqzones = L.cqzones();
-		var ituzones = L.ituzones();
-		var maidenhead = L.maidenhead();
 
-		var osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+		var osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
 			attribution: 'Map data © <a href="https://openstreetmap.org">OpenStreetMap</a> contributors',
 			minZoom: 0,
-			maxZoom: 20
+			maxZoom: 19
 		});
 		var map = L.map('map', {
 			layers: [osm],
